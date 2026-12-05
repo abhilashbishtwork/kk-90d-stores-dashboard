@@ -5,7 +5,7 @@
       "display_name": "Basaveshwara Nagar",
       "city": "Bengaluru",
       "launch_date": "2026-10-29",
-      "days_since_launch": 36,
+      "days_since_launch": 37,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -634,28 +634,45 @@
             },
             "dine_in": 3577.1,
             "dine_in_orders": 8
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 0.0,
+              "zomato": 0.0,
+              "ownly": 0.0
+            },
+            "total": 784.0,
+            "online_orders": 0,
+            "orders_by_channel": {
+              "swiggy": 0,
+              "zomato": 0,
+              "ownly": 0
+            },
+            "dine_in": 784.0,
+            "dine_in_orders": 2
           }
         ],
         "wtd": {
           "online": 0.0,
-          "total": 9693.1,
+          "total": 10477.1,
           "online_orders": 0,
-          "dine_in": 9693.1,
-          "dine_in_orders": 22
+          "dine_in": 10477.1,
+          "dine_in_orders": 24
         },
         "mtd": {
           "online": 0.0,
-          "total": 6795.1,
+          "total": 7579.1,
           "online_orders": 0,
-          "dine_in": 6795.1,
-          "dine_in_orders": 18
+          "dine_in": 7579.1,
+          "dine_in_orders": 20
         },
         "lifetime": {
           "online": 0.0,
-          "total": 112660.70000000001,
+          "total": 113444.70000000001,
           "online_orders": 0,
-          "dine_in": 112660.70000000001,
-          "dine_in_orders": 235
+          "dine_in": 113444.70000000001,
+          "dine_in_orders": 237
         }
       },
       "ops_computed": {
@@ -673,7 +690,7 @@
       "display_name": "Mantri Mall",
       "city": "Bengaluru",
       "launch_date": "2026-08-13",
-      "days_since_launch": 113,
+      "days_since_launch": 114,
       "ratings": {
         "swiggy": {
           "rating": 4.6,
@@ -691,23 +708,6 @@
       },
       "revenue": {
         "daily": [
-          {
-            "date": "2026-09-05",
-            "online": {
-              "swiggy": 2463.26,
-              "zomato": 1226.22,
-              "ownly": 142.0
-            },
-            "total": 41648.74,
-            "online_orders": 13,
-            "orders_by_channel": {
-              "swiggy": 8,
-              "zomato": 4,
-              "ownly": 1
-            },
-            "dine_in": 37817.259999999995,
-            "dine_in_orders": 76
-          },
           {
             "date": "2026-09-06",
             "online": {
@@ -2220,46 +2220,49 @@
             },
             "dine_in": 16270.300000000001,
             "dine_in_orders": 32
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 4619.02,
+              "zomato": 1631.58,
+              "ownly": 546.75
+            },
+            "total": 24946.22,
+            "online_orders": 17,
+            "orders_by_channel": {
+              "swiggy": 11,
+              "zomato": 3,
+              "ownly": 3
+            },
+            "dine_in": 18148.870000000003,
+            "dine_in_orders": 42
           }
         ],
         "wtd": {
-          "online": 19681.120000000003,
-          "total": 88722.47,
-          "online_orders": 46,
-          "dine_in": 69041.35,
-          "dine_in_orders": 149
+          "online": 26478.47,
+          "total": 113668.69,
+          "online_orders": 63,
+          "dine_in": 87190.22,
+          "dine_in_orders": 191
         },
         "mtd": {
-          "online": 16880.53,
-          "total": 65740.51000000001,
-          "online_orders": 35,
-          "dine_in": 48859.98,
-          "dine_in_orders": 102
+          "online": 23677.879999999997,
+          "total": 90686.73000000001,
+          "online_orders": 52,
+          "dine_in": 67008.85,
+          "dine_in_orders": 144
         },
         "lifetime": {
-          "online": 493110.77,
-          "total": 2672014.05,
-          "online_orders": 1209,
-          "dine_in": 2178903.279999999,
-          "dine_in_orders": 4625
+          "online": 496076.64,
+          "total": 2655311.5299999993,
+          "online_orders": 1213,
+          "dine_in": 2159234.889999999,
+          "dine_in_orders": 4591
         }
       },
       "ops_computed": {
         "daily": [
-          {
-            "date": "2026-09-05",
-            "platform": "Zomato",
-            "order_count": 4,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 6.0
-          },
-          {
-            "date": "2026-09-05",
-            "platform": "Swiggy",
-            "order_count": 9,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 1.6
-          },
           {
             "date": "2026-09-06",
             "platform": "Zomato",
@@ -3498,19 +3501,25 @@
             "order_count": 6,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 3,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 7.6
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 11,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 9.0
           }
         ]
       },
       "cancellations": {
         "daily": [
-          {
-            "date": "2026-09-05",
-            "channel": "swiggy",
-            "cancelled_by": "aggregator",
-            "reason": "Cancelled by platform",
-            "caused_by": "Platform",
-            "count": 1
-          },
           {
             "date": "2026-09-12",
             "channel": "swiggy",
@@ -3699,33 +3708,6 @@
       },
       "discounts": {
         "daily": [
-          {
-            "date": "2026-09-05",
-            "channel": "zomato",
-            "gross_sales": 1429.0,
-            "discount": 283.0,
-            "aggregator_discount": 0.0,
-            "merchant_discount": 283.0,
-            "orders": 4
-          },
-          {
-            "date": "2026-09-05",
-            "channel": "swiggy",
-            "gross_sales": 5331.0,
-            "discount": 2972.74,
-            "aggregator_discount": 0.0,
-            "merchant_discount": 2972.74,
-            "orders": 8
-          },
-          {
-            "date": "2026-09-05",
-            "channel": "ownly",
-            "gross_sales": 142.0,
-            "discount": 0.0,
-            "aggregator_discount": 0.0,
-            "merchant_discount": 0.0,
-            "orders": 1
-          },
           {
             "date": "2026-09-06",
             "channel": "zomato",
@@ -5732,6 +5714,33 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 1306.0,
             "orders": 6
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 2895.0,
+            "discount": 1315.5,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1315.5,
+            "orders": 3
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 6811.0,
+            "discount": 2441.98,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 2441.98,
+            "orders": 11
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "ownly",
+            "gross_sales": 607.5,
+            "discount": 60.75,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 60.75,
+            "orders": 3
           }
         ]
       }
@@ -5741,7 +5750,7 @@
       "display_name": "Mohali Walk",
       "city": "Chandigarh Tricity",
       "launch_date": "2026-09-20",
-      "days_since_launch": 75,
+      "days_since_launch": 76,
       "ratings": {
         "swiggy": {
           "rating": 4.4,
@@ -7033,28 +7042,45 @@
             },
             "dine_in": 3300.2,
             "dine_in_orders": 11
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 0.0,
+              "zomato": 0.0,
+              "ownly": 0.0
+            },
+            "total": 3016.57,
+            "online_orders": 0,
+            "orders_by_channel": {
+              "swiggy": 0,
+              "zomato": 0,
+              "ownly": 0
+            },
+            "dine_in": 3016.57,
+            "dine_in_orders": 9
           }
         ],
         "wtd": {
           "online": 272.0,
-          "total": 11377.54,
+          "total": 14394.11,
           "online_orders": 3,
-          "dine_in": 11105.54,
-          "dine_in_orders": 35
+          "dine_in": 14122.11,
+          "dine_in_orders": 44
         },
         "mtd": {
           "online": 272.0,
-          "total": 7893.54,
+          "total": 10910.11,
           "online_orders": 3,
-          "dine_in": 7621.54,
-          "dine_in_orders": 26
+          "dine_in": 10638.11,
+          "dine_in_orders": 35
         },
         "lifetime": {
           "online": 587.0,
-          "total": 314796.39999999997,
+          "total": 317812.97,
           "online_orders": 6,
-          "dine_in": 314209.39999999997,
-          "dine_in_orders": 998
+          "dine_in": 317225.97,
+          "dine_in_orders": 1007
         }
       },
       "ops_computed": {
@@ -7218,7 +7244,7 @@
       "display_name": "Nexus Elante Mall",
       "city": "Chandigarh Tricity",
       "launch_date": "2026-09-18",
-      "days_since_launch": 77,
+      "days_since_launch": 78,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -7532,14 +7558,14 @@
               "zomato": 942.0,
               "ownly": 0.0
             },
-            "total": 6941.200000000001,
+            "total": 6941.2,
             "online_orders": 4,
             "orders_by_channel": {
               "swiggy": 1,
               "zomato": 3,
               "ownly": 0
             },
-            "dine_in": 5822.200000000001,
+            "dine_in": 5822.2,
             "dine_in_orders": 12
           },
           {
@@ -8544,28 +8570,45 @@
             },
             "dine_in": 4498.34,
             "dine_in_orders": 14
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 1514.0,
+              "zomato": 439.36,
+              "ownly": 0.0
+            },
+            "total": 7504.27,
+            "online_orders": 7,
+            "orders_by_channel": {
+              "swiggy": 4,
+              "zomato": 3,
+              "ownly": 0
+            },
+            "dine_in": 5550.91,
+            "dine_in_orders": 10
           }
         ],
         "wtd": {
-          "online": 10209.0,
-          "total": 31219.38,
-          "online_orders": 22,
-          "dine_in": 21010.379999999997,
-          "dine_in_orders": 45
+          "online": 12162.36,
+          "total": 38723.65,
+          "online_orders": 29,
+          "dine_in": 26561.289999999997,
+          "dine_in_orders": 55
         },
         "mtd": {
-          "online": 6683.0,
-          "total": 21101.059999999998,
-          "online_orders": 16,
-          "dine_in": 14418.06,
-          "dine_in_orders": 36
+          "online": 8636.36,
+          "total": 28605.329999999998,
+          "online_orders": 23,
+          "dine_in": 19968.97,
+          "dine_in_orders": 46
         },
         "lifetime": {
-          "online": 129712.62999999999,
-          "total": 700962.37,
-          "online_orders": 333,
-          "dine_in": 571249.7399999999,
-          "dine_in_orders": 1136
+          "online": 131665.99,
+          "total": 708466.64,
+          "online_orders": 340,
+          "dine_in": 576800.6499999999,
+          "dine_in_orders": 1146
         }
       },
       "ops_computed": {
@@ -9430,6 +9473,20 @@
             "order_count": 1,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 6.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 3,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 4,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 0.8
           }
         ]
       },
@@ -10631,6 +10688,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 184.0,
             "orders": 1
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 445.0,
+            "discount": 5.640000000000001,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 5.640000000000001,
+            "orders": 3
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 2518.0,
+            "discount": 1109.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1109.0,
+            "orders": 4
           }
         ]
       }
@@ -10640,7 +10715,7 @@
       "display_name": "Medavakkam",
       "city": "Chennai",
       "launch_date": "2026-09-21",
-      "days_since_launch": 74,
+      "days_since_launch": 75,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -11915,26 +11990,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 6734.34,
+              "zomato": 4535.73,
+              "ownly": 0.0
+            },
+            "total": 11270.07,
+            "online_orders": 26,
+            "orders_by_channel": {
+              "swiggy": 19,
+              "zomato": 7,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 28116.940000000002,
-          "total": 28116.940000000002,
-          "online_orders": 68,
+          "online": 39387.01,
+          "total": 39387.01,
+          "online_orders": 94,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 23645.9,
-          "total": 23645.9,
-          "online_orders": 52,
+          "online": 34915.97,
+          "total": 34915.97,
+          "online_orders": 78,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 453560.01999999984,
-          "total": 453560.01999999984,
-          "online_orders": 1060,
+          "online": 464830.08999999985,
+          "total": 464830.08999999985,
+          "online_orders": 1086,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -12962,6 +13054,20 @@
             "order_count": 15,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 9.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 7,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 19.2
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 19,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 17.0
           }
         ]
       },
@@ -14332,6 +14438,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 2348.0,
             "orders": 15
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 6095.0,
+            "discount": 1856.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1856.0,
+            "orders": 7
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 10568.32,
+            "discount": 4348.98,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 4348.99,
+            "orders": 19
           }
         ]
       }
@@ -14341,7 +14465,7 @@
       "display_name": "Balanagar",
       "city": "Hyderabad",
       "launch_date": "2026-11-21",
-      "days_since_launch": 13,
+      "days_since_launch": 14,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -14579,26 +14703,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 957.01,
+              "zomato": 1838.0,
+              "ownly": 0.0
+            },
+            "total": 2795.01,
+            "online_orders": 8,
+            "orders_by_channel": {
+              "swiggy": 3,
+              "zomato": 5,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 15981.0,
-          "total": 15981.0,
-          "online_orders": 46,
+          "online": 18776.010000000002,
+          "total": 18776.010000000002,
+          "online_orders": 54,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 9530.0,
-          "total": 9530.0,
-          "online_orders": 30,
+          "online": 12325.01,
+          "total": 12325.01,
+          "online_orders": 38,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 43506.05,
-          "total": 43506.05,
-          "online_orders": 116,
+          "online": 46301.060000000005,
+          "total": 46301.060000000005,
+          "online_orders": 124,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -14770,6 +14911,20 @@
             "date": "2026-12-03",
             "platform": "Zomato",
             "order_count": 6,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 5,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 3,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 0.0
           }
@@ -15012,6 +15167,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 1742.0,
             "orders": 6
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 3120.0,
+            "discount": 1282.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1282.0,
+            "orders": 5
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 1240.0,
+            "discount": 362.99,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 362.99,
+            "orders": 3
           }
         ]
       }
@@ -15021,7 +15194,7 @@
       "display_name": "Pacific Mall Jaipur",
       "city": "Jaipur",
       "launch_date": "2026-10-13",
-      "days_since_launch": 52,
+      "days_since_launch": 53,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -15922,28 +16095,45 @@
             },
             "dine_in": 6717.470000000001,
             "dine_in_orders": 15
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 1533.33,
+              "zomato": 1372.8100000000002,
+              "ownly": 0.0
+            },
+            "total": 11230.16,
+            "online_orders": 9,
+            "orders_by_channel": {
+              "swiggy": 6,
+              "zomato": 3,
+              "ownly": 0
+            },
+            "dine_in": 8324.02,
+            "dine_in_orders": 22
           }
         ],
         "wtd": {
-          "online": 8523.68,
-          "total": 38191.590000000004,
-          "online_orders": 21,
-          "dine_in": 29667.91,
-          "dine_in_orders": 77
+          "online": 11429.82,
+          "total": 49421.75,
+          "online_orders": 30,
+          "dine_in": 37991.93,
+          "dine_in_orders": 99
         },
         "mtd": {
-          "online": 4508.620000000001,
-          "total": 25024.100000000002,
-          "online_orders": 15,
-          "dine_in": 20515.48,
-          "dine_in_orders": 56
+          "online": 7414.760000000001,
+          "total": 36254.26,
+          "online_orders": 24,
+          "dine_in": 28839.5,
+          "dine_in_orders": 78
         },
         "lifetime": {
-          "online": 68967.57,
-          "total": 708336.0299999999,
-          "online_orders": 194,
-          "dine_in": 639368.46,
-          "dine_in_orders": 1646
+          "online": 71873.71,
+          "total": 719566.19,
+          "online_orders": 203,
+          "dine_in": 647692.48,
+          "dine_in_orders": 1668
         }
       },
       "ops_computed": {
@@ -16486,6 +16676,20 @@
             "order_count": 2,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.6
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 6,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 3,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
           }
         ]
       },
@@ -17282,6 +17486,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 194.0,
             "orders": 2
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 1841.32,
+            "discount": 427.99,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 428.0,
+            "orders": 6
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 1840.0,
+            "discount": 557.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 557.0,
+            "orders": 3
           }
         ]
       }
@@ -17291,7 +17513,7 @@
       "display_name": "Mall of Jaipur",
       "city": "Jaipur",
       "launch_date": "2026-09-22",
-      "days_since_launch": 73,
+      "days_since_launch": 74,
       "ratings": {
         "swiggy": {
           "rating": 4.0,
@@ -17671,7 +17893,7 @@
       "display_name": "Ulwe",
       "city": "Mumbai",
       "launch_date": "2026-11-21",
-      "days_since_launch": 13,
+      "days_since_launch": 14,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -17909,28 +18131,45 @@
             },
             "dine_in": 5413.200000000001,
             "dine_in_orders": 13
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 608.01,
+              "zomato": 3642.0,
+              "ownly": 0.0
+            },
+            "total": 10113.91,
+            "online_orders": 18,
+            "orders_by_channel": {
+              "swiggy": 3,
+              "zomato": 15,
+              "ownly": 0
+            },
+            "dine_in": 5863.9,
+            "dine_in_orders": 21
           }
         ],
         "wtd": {
-          "online": 11170.0,
-          "total": 26996.030000000002,
-          "online_orders": 47,
-          "dine_in": 15826.03,
-          "dine_in_orders": 56
+          "online": 15420.01,
+          "total": 37109.94,
+          "online_orders": 65,
+          "dine_in": 21689.93,
+          "dine_in_orders": 77
         },
         "mtd": {
-          "online": 8039.0,
-          "total": 20977.300000000003,
-          "online_orders": 31,
-          "dine_in": 12938.300000000001,
-          "dine_in_orders": 41
+          "online": 12289.01,
+          "total": 31091.210000000003,
+          "online_orders": 49,
+          "dine_in": 18802.2,
+          "dine_in_orders": 62
         },
         "lifetime": {
-          "online": 27724.25,
-          "total": 73281.23,
-          "online_orders": 98,
-          "dine_in": 45556.98000000001,
-          "dine_in_orders": 167
+          "online": 31974.260000000002,
+          "total": 83395.14,
+          "online_orders": 116,
+          "dine_in": 51420.88000000001,
+          "dine_in_orders": 188
         }
       },
       "ops_computed": {
@@ -18093,6 +18332,20 @@
             "date": "2026-12-03",
             "platform": "Zomato",
             "order_count": 7,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 3,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 0.6
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 15,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.0
           }
@@ -18318,6 +18571,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 1188.0,
             "orders": 7
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 1024.0,
+            "discount": 470.99,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 471.0,
+            "orders": 3
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 6850.0,
+            "discount": 3208.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 3208.0,
+            "orders": 15
           }
         ]
       }
@@ -18327,7 +18598,7 @@
       "display_name": "Bhandup",
       "city": "Mumbai",
       "launch_date": "2026-11-19",
-      "days_since_launch": 15,
+      "days_since_launch": 16,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -18565,26 +18836,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 521.0,
+              "zomato": 1865.0,
+              "ownly": 0.0
+            },
+            "total": 2386.0,
+            "online_orders": 7,
+            "orders_by_channel": {
+              "swiggy": 1,
+              "zomato": 6,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 5018.42,
-          "total": 5018.42,
-          "online_orders": 17,
+          "online": 7404.42,
+          "total": 7404.42,
+          "online_orders": 24,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 4381.42,
-          "total": 4381.42,
-          "online_orders": 13,
+          "online": 6767.42,
+          "total": 6767.42,
+          "online_orders": 20,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 13178.42,
-          "total": 13178.42,
-          "online_orders": 48,
+          "online": 15564.42,
+          "total": 15564.42,
+          "online_orders": 55,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -18730,6 +19018,20 @@
             "order_count": 3,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 10.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 1,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 3.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 6,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 4.0
           }
         ]
       },
@@ -18933,6 +19235,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 958.0,
             "orders": 3
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 575.0,
+            "discount": 104.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 104.0,
+            "orders": 1
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 3845.0,
+            "discount": 1980.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1980.0,
+            "orders": 6
           }
         ]
       }
@@ -18942,7 +19262,7 @@
       "display_name": "CBD Belapur",
       "city": "Mumbai",
       "launch_date": "2026-11-19",
-      "days_since_launch": 15,
+      "days_since_launch": 16,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -19146,26 +19466,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 528.0,
+              "zomato": 2900.0,
+              "ownly": 0.0
+            },
+            "total": 3428.0,
+            "online_orders": 5,
+            "orders_by_channel": {
+              "swiggy": 1,
+              "zomato": 4,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 2914.33,
-          "total": 2914.33,
-          "online_orders": 12,
+          "online": 6342.33,
+          "total": 6342.33,
+          "online_orders": 17,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 2160.0,
-          "total": 2160.0,
-          "online_orders": 9,
+          "online": 5588.0,
+          "total": 5588.0,
+          "online_orders": 14,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 7826.360000000001,
-          "total": 7826.360000000001,
-          "online_orders": 33,
+          "online": 11254.36,
+          "total": 11254.36,
+          "online_orders": 38,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -19311,6 +19648,20 @@
             "order_count": 2,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 4,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 6.2
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 1,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 2.0
           }
         ]
       },
@@ -19550,6 +19901,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 270.0,
             "orders": 2
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 4334.0,
+            "discount": 1434.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1434.0,
+            "orders": 4
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 630.0,
+            "discount": 132.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 132.0,
+            "orders": 1
           }
         ]
       }
@@ -19559,7 +19928,7 @@
       "display_name": "Koparkhairane",
       "city": "Mumbai",
       "launch_date": "2026-11-19",
-      "days_since_launch": 15,
+      "days_since_launch": 16,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -19814,26 +20183,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 435.0,
+              "zomato": 2118.0,
+              "ownly": 0.0
+            },
+            "total": 2553.0,
+            "online_orders": 11,
+            "orders_by_channel": {
+              "swiggy": 2,
+              "zomato": 9,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 7649.0,
-          "total": 7649.0,
-          "online_orders": 25,
+          "online": 10202.0,
+          "total": 10202.0,
+          "online_orders": 36,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 6746.0,
-          "total": 6746.0,
-          "online_orders": 21,
+          "online": 9299.0,
+          "total": 9299.0,
+          "online_orders": 32,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 21043.03,
-          "total": 21043.03,
-          "online_orders": 69,
+          "online": 23596.03,
+          "total": 23596.03,
+          "online_orders": 80,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -20014,6 +20400,20 @@
             "order_count": 5,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.6
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 2,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 0.8
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 9,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
           }
         ]
       },
@@ -20261,6 +20661,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 1286.0,
             "orders": 5
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 755.0,
+            "discount": 340.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 340.0,
+            "orders": 2
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 4312.0,
+            "discount": 2194.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 2194.0,
+            "orders": 9
           }
         ]
       }
@@ -20270,7 +20688,7 @@
       "display_name": "Inorbit Vashi",
       "city": "Mumbai",
       "launch_date": "2026-10-07",
-      "days_since_launch": 58,
+      "days_since_launch": 59,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -21273,28 +21691,45 @@
             },
             "dine_in": 6363.33,
             "dine_in_orders": 25
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 730.0,
+              "zomato": 576.73,
+              "ownly": 0.0
+            },
+            "total": 6829.73,
+            "online_orders": 6,
+            "orders_by_channel": {
+              "swiggy": 4,
+              "zomato": 2,
+              "ownly": 0
+            },
+            "dine_in": 5523.0,
+            "dine_in_orders": 18
           }
         ],
         "wtd": {
-          "online": 4928.99,
-          "total": 27881.57,
-          "online_orders": 19,
-          "dine_in": 22952.58,
-          "dine_in_orders": 89
+          "online": 6235.719999999999,
+          "total": 34711.3,
+          "online_orders": 25,
+          "dine_in": 28475.58,
+          "dine_in_orders": 107
         },
         "mtd": {
-          "online": 3964.9900000000002,
-          "total": 23235.57,
-          "online_orders": 15,
-          "dine_in": 19270.58,
-          "dine_in_orders": 73
+          "online": 5271.72,
+          "total": 30065.3,
+          "online_orders": 21,
+          "dine_in": 24793.58,
+          "dine_in_orders": 91
         },
         "lifetime": {
-          "online": 148321.02000000002,
-          "total": 555926.1000000001,
-          "online_orders": 518,
-          "dine_in": 407605.08,
-          "dine_in_orders": 1443
+          "online": 149627.75000000003,
+          "total": 562755.8300000001,
+          "online_orders": 524,
+          "dine_in": 413128.08,
+          "dine_in_orders": 1461
         }
       },
       "ops_computed": {
@@ -22026,6 +22461,20 @@
             "order_count": 3,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 5.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 4,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 8.2
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 3,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 8.6
           }
         ]
       },
@@ -22628,6 +23077,14 @@
             "channel": "zomato",
             "cancelled_by": "aggregator",
             "reason": "Store busy",
+            "caused_by": "Restaurant",
+            "count": 1
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "cancelled_by": "aggregator",
+            "reason": "Restaurant closed",
             "caused_by": "Restaurant",
             "count": 1
           }
@@ -23543,6 +24000,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 210.0,
             "orders": 3
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 1165.0,
+            "discount": 510.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 510.0,
+            "orders": 4
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 1525.0,
+            "discount": 986.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 986.0,
+            "orders": 2
           }
         ]
       }
@@ -23552,7 +24027,7 @@
       "display_name": "Nerul",
       "city": "Mumbai",
       "launch_date": "2026-09-23",
-      "days_since_launch": 72,
+      "days_since_launch": 73,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -24084,10 +24559,10 @@
             "date": "2026-10-25",
             "online": {
               "swiggy": 3163.61,
-              "zomato": 2620.4300000000003,
+              "zomato": 2620.43,
               "ownly": 0.0
             },
-            "total": 5784.040000000001,
+            "total": 5784.04,
             "online_orders": 17,
             "orders_by_channel": {
               "swiggy": 11,
@@ -24742,26 +25217,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 1354.01,
+              "zomato": 209.72,
+              "ownly": 0.0
+            },
+            "total": 1563.73,
+            "online_orders": 5,
+            "orders_by_channel": {
+              "swiggy": 4,
+              "zomato": 1,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 6620.870000000001,
-          "total": 6620.870000000001,
-          "online_orders": 24,
+          "online": 8184.6,
+          "total": 8184.6,
+          "online_orders": 29,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 5421.59,
-          "total": 5421.59,
-          "online_orders": 19,
+          "online": 6985.32,
+          "total": 6985.32,
+          "online_orders": 24,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 197301.85999999996,
-          "total": 197301.85999999996,
-          "online_orders": 624,
+          "online": 198865.58999999997,
+          "total": 198865.58999999997,
+          "online_orders": 629,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -25649,6 +26141,20 @@
             "order_count": 2,
             "cancelled_orders": 2,
             "kpt_p80_minutes": null
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 4,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 29.8
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 1,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 3.0
           }
         ]
       },
@@ -27348,6 +27854,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 2000.0,
             "orders": 6
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 1570.0,
+            "discount": 280.99,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 280.99,
+            "orders": 4
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 420.0,
+            "discount": 224.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 224.0,
+            "orders": 1
           }
         ]
       }
@@ -27357,7 +27881,7 @@
       "display_name": "Panvel",
       "city": "Mumbai",
       "launch_date": "2026-09-23",
-      "days_since_launch": 72,
+      "days_since_launch": 73,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -27923,10 +28447,10 @@
             "date": "2026-10-25",
             "online": {
               "swiggy": 1654.0,
-              "zomato": 1897.1100000000001,
+              "zomato": 1897.11,
               "ownly": 0.0
             },
-            "total": 3551.11,
+            "total": 3551.1099999999997,
             "online_orders": 12,
             "orders_by_channel": {
               "swiggy": 6,
@@ -28598,26 +29122,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 2922.0,
+              "zomato": 1120.29,
+              "ownly": 0.0
+            },
+            "total": 4042.29,
+            "online_orders": 10,
+            "orders_by_channel": {
+              "swiggy": 8,
+              "zomato": 2,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 9613.69,
-          "total": 9613.69,
-          "online_orders": 33,
+          "online": 13655.98,
+          "total": 13655.98,
+          "online_orders": 43,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 6854.42,
-          "total": 6854.42,
-          "online_orders": 22,
+          "online": 10896.71,
+          "total": 10896.71,
+          "online_orders": 32,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 172584.18999999992,
-          "total": 172584.18999999992,
-          "online_orders": 642,
+          "online": 176626.47999999992,
+          "total": 176626.47999999992,
+          "online_orders": 652,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -29484,6 +30025,20 @@
             "order_count": 4,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 18.2
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 2,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 5.8
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 8,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 16.6
           }
         ]
       },
@@ -30925,6 +31480,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 1208.0,
             "orders": 4
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 1540.0,
+            "discount": 493.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 493.0,
+            "orders": 2
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 4556.0,
+            "discount": 1759.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1759.0,
+            "orders": 8
           }
         ]
       }
@@ -30934,7 +31507,7 @@
       "display_name": "Airoli",
       "city": "Mumbai",
       "launch_date": "2026-09-23",
-      "days_since_launch": 72,
+      "days_since_launch": 73,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -32175,26 +32748,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 668.01,
+              "zomato": 0.0,
+              "ownly": 0.0
+            },
+            "total": 668.01,
+            "online_orders": 2,
+            "orders_by_channel": {
+              "swiggy": 2,
+              "zomato": 0,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 5025.04,
-          "total": 5025.04,
-          "online_orders": 18,
+          "online": 5693.05,
+          "total": 5693.05,
+          "online_orders": 20,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 2998.04,
-          "total": 2998.04,
-          "online_orders": 8,
+          "online": 3666.05,
+          "total": 3666.05,
+          "online_orders": 10,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 158684.03000000003,
-          "total": 158684.03000000003,
-          "online_orders": 594,
+          "online": 159352.04000000004,
+          "total": 159352.04000000004,
+          "online_orders": 596,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -32949,6 +33539,13 @@
             "order_count": 1,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 20.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 2,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 3.0
           }
         ]
       },
@@ -34140,6 +34737,15 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 258.96,
             "orders": 1
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 1005.0,
+            "discount": 406.99,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 406.98,
+            "orders": 2
           }
         ]
       }
@@ -34149,7 +34755,7 @@
       "display_name": "Kharghar",
       "city": "Mumbai",
       "launch_date": "2026-09-22",
-      "days_since_launch": 73,
+      "days_since_launch": 74,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -35390,26 +35996,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 2912.01,
+              "zomato": 2078.48,
+              "ownly": 0.0
+            },
+            "total": 4990.49,
+            "online_orders": 16,
+            "orders_by_channel": {
+              "swiggy": 8,
+              "zomato": 8,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 10834.82,
-          "total": 10834.82,
-          "online_orders": 44,
+          "online": 15825.31,
+          "total": 15825.31,
+          "online_orders": 60,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 8950.98,
-          "total": 8950.98,
-          "online_orders": 38,
+          "online": 13941.47,
+          "total": 13941.47,
+          "online_orders": 54,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 198938.31999999998,
-          "total": 198938.31999999998,
-          "online_orders": 790,
+          "online": 203928.80999999997,
+          "total": 203928.80999999997,
+          "online_orders": 806,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -35782,17 +36405,17 @@
           },
           {
             "date": "2026-10-26",
-            "platform": "Swiggy",
-            "order_count": 13,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 12.0
-          },
-          {
-            "date": "2026-10-26",
             "platform": "Zomato",
             "order_count": 2,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 7.8
+          },
+          {
+            "date": "2026-10-26",
+            "platform": "Swiggy",
+            "order_count": 13,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 12.0
           },
           {
             "date": "2026-10-27",
@@ -36325,6 +36948,20 @@
             "order_count": 9,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 7.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 10,
+            "cancelled_orders": 2,
+            "kpt_p80_minutes": 7.6
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 9,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 7.4
           }
         ]
       },
@@ -36848,6 +37485,30 @@
             "cancelled_by": "aggregator",
             "reason": "Customer cancelled",
             "caused_by": "Customer",
+            "count": 1
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "cancelled_by": "aggregator",
+            "reason": "Item out of stock",
+            "caused_by": "Restaurant",
+            "count": 1
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "cancelled_by": "aggregator",
+            "reason": "Item out of stock",
+            "caused_by": "Restaurant",
+            "count": 1
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "cancelled_by": "merchant",
+            "reason": "Item out of stock",
+            "caused_by": "Restaurant",
             "count": 1
           }
         ]
@@ -37987,6 +38648,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 2014.4,
             "orders": 9
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 4295.0,
+            "discount": 2352.5,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 2352.5,
+            "orders": 8
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 4840.0,
+            "discount": 2097.99,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 2097.99,
+            "orders": 8
           }
         ]
       }
@@ -37996,7 +38675,7 @@
       "display_name": "Dilshad Garden",
       "city": "NCR",
       "launch_date": "2026-10-29",
-      "days_since_launch": 36,
+      "days_since_launch": 37,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -38068,7 +38747,7 @@
       "display_name": "Pacific Tagore Garden Mall",
       "city": "NCR",
       "launch_date": "2026-09-12",
-      "days_since_launch": 83,
+      "days_since_launch": 84,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -39496,28 +40175,45 @@
             },
             "dine_in": 18209.84,
             "dine_in_orders": 51
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 3457.33,
+              "zomato": 426.93,
+              "ownly": 0.0
+            },
+            "total": 24637.61,
+            "online_orders": 9,
+            "orders_by_channel": {
+              "swiggy": 8,
+              "zomato": 1,
+              "ownly": 0
+            },
+            "dine_in": 20753.350000000002,
+            "dine_in_orders": 52
           }
         ],
         "wtd": {
-          "online": 15268.369999999999,
-          "total": 80524.12,
-          "online_orders": 40,
-          "dine_in": 65255.75,
-          "dine_in_orders": 208
+          "online": 19152.629999999997,
+          "total": 105161.73,
+          "online_orders": 49,
+          "dine_in": 86009.1,
+          "dine_in_orders": 260
         },
         "mtd": {
-          "online": 12119.069999999998,
-          "total": 57891.21,
-          "online_orders": 30,
-          "dine_in": 45772.14,
-          "dine_in_orders": 153
+          "online": 16003.329999999998,
+          "total": 82528.82,
+          "online_orders": 39,
+          "dine_in": 66525.49,
+          "dine_in_orders": 205
         },
         "lifetime": {
-          "online": 348020.64,
-          "total": 2091719.4900000002,
-          "online_orders": 981,
-          "dine_in": 1743698.8499999996,
-          "dine_in_orders": 5105
+          "online": 351904.9,
+          "total": 2116357.1,
+          "online_orders": 990,
+          "dine_in": 1764452.1999999997,
+          "dine_in_orders": 5157
         }
       },
       "ops_computed": {
@@ -40606,6 +41302,20 @@
             "order_count": 5,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 2,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 9,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 0.4
           }
         ]
       },
@@ -40807,16 +41517,16 @@
             "date": "2026-11-25",
             "channel": "swiggy",
             "cancelled_by": "aggregator",
-            "reason": "Cancelled by platform",
-            "caused_by": "Platform",
+            "reason": "Other (code 14)",
+            "caused_by": "Other",
             "count": 1
           },
           {
             "date": "2026-11-25",
             "channel": "swiggy",
             "cancelled_by": "aggregator",
-            "reason": "Other (code 14)",
-            "caused_by": "Other",
+            "reason": "Cancelled by platform",
+            "caused_by": "Platform",
             "count": 1
           },
           {
@@ -40825,6 +41535,22 @@
             "cancelled_by": "aggregator",
             "reason": "Cancelled by platform",
             "caused_by": "Platform",
+            "count": 1
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "cancelled_by": "aggregator",
+            "reason": "since you failed to respond to our delivery executive's calls",
+            "caused_by": "Other",
+            "count": 1
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "cancelled_by": "aggregator",
+            "reason": "Customer cancelled",
+            "caused_by": "Customer",
             "count": 1
           }
         ]
@@ -42216,6 +42942,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 926.0,
             "orders": 5
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 465.0,
+            "discount": 66.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 66.0,
+            "orders": 1
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 5339.639999999999,
+            "discount": 2057.31,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 2057.31,
+            "orders": 8
           }
         ]
       }
@@ -42225,7 +42969,7 @@
       "display_name": "ODC",
       "city": "Pune",
       "launch_date": "2026-12-01",
-      "days_since_launch": 3,
+      "days_since_launch": 4,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -42298,7 +43042,7 @@
       "display_name": "Nexus Westend",
       "city": "Pune",
       "launch_date": "2026-10-07",
-      "days_since_launch": 58,
+      "days_since_launch": 59,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -43301,28 +44045,45 @@
             },
             "dine_in": 4252.0,
             "dine_in_orders": 17
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 1085.0,
+              "zomato": 746.8599999999999,
+              "ownly": 0.0
+            },
+            "total": 5987.63,
+            "online_orders": 6,
+            "orders_by_channel": {
+              "swiggy": 4,
+              "zomato": 2,
+              "ownly": 0
+            },
+            "dine_in": 4155.77,
+            "dine_in_orders": 24
           }
         ],
         "wtd": {
-          "online": 5647.52,
-          "total": 22912.019999999997,
-          "online_orders": 21,
-          "dine_in": 17264.5,
-          "dine_in_orders": 71
+          "online": 7479.38,
+          "total": 28899.649999999998,
+          "online_orders": 27,
+          "dine_in": 21420.27,
+          "dine_in_orders": 95
         },
         "mtd": {
-          "online": 3702.52,
-          "total": 17599.52,
-          "online_orders": 9,
-          "dine_in": 13897.0,
-          "dine_in_orders": 58
+          "online": 5534.38,
+          "total": 23587.15,
+          "online_orders": 15,
+          "dine_in": 18052.77,
+          "dine_in_orders": 82
         },
         "lifetime": {
-          "online": 96059.74999999999,
-          "total": 456970.52999999985,
-          "online_orders": 328,
-          "dine_in": 360910.77999999997,
-          "dine_in_orders": 1596
+          "online": 97891.60999999999,
+          "total": 462958.15999999986,
+          "online_orders": 334,
+          "dine_in": 365066.55,
+          "dine_in_orders": 1620
         }
       },
       "ops_computed": {
@@ -44026,6 +44787,20 @@
             "order_count": 3,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 16.6
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 4,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 6.8
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 3,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 6.2
           }
         ]
       },
@@ -44297,6 +45072,14 @@
           },
           {
             "date": "2026-11-29",
+            "channel": "zomato",
+            "cancelled_by": "aggregator",
+            "reason": "Restaurant closed",
+            "caused_by": "Restaurant",
+            "count": 1
+          },
+          {
+            "date": "2026-12-04",
             "channel": "zomato",
             "cancelled_by": "aggregator",
             "reason": "Restaurant closed",
@@ -45179,6 +45962,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 489.0,
             "orders": 3
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 1665.0,
+            "discount": 665.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 665.0,
+            "orders": 4
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 1075.0,
+            "discount": 377.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 377.0,
+            "orders": 2
           }
         ]
       }
@@ -45188,7 +45989,7 @@
       "display_name": "JM Road",
       "city": "Pune",
       "launch_date": "2026-08-27",
-      "days_since_launch": 99,
+      "days_since_launch": 100,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -45206,23 +46007,6 @@
       },
       "revenue": {
         "daily": [
-          {
-            "date": "2026-09-05",
-            "online": {
-              "swiggy": 115.0,
-              "zomato": 0.0,
-              "ownly": 0.0
-            },
-            "total": 12887.86,
-            "online_orders": 1,
-            "orders_by_channel": {
-              "swiggy": 1,
-              "zomato": 0,
-              "ownly": 0
-            },
-            "dine_in": 12772.86,
-            "dine_in_orders": 47
-          },
           {
             "date": "2026-09-06",
             "online": {
@@ -46043,7 +46827,7 @@
             "date": "2026-10-25",
             "online": {
               "swiggy": 2054.0,
-              "zomato": 3014.1900000000005,
+              "zomato": 3014.19,
               "ownly": 0.0
             },
             "total": 11904.42,
@@ -46718,39 +47502,49 @@
             },
             "dine_in": 7304.2,
             "dine_in_orders": 23
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 2121.01,
+              "zomato": 1485.16,
+              "ownly": 0.0
+            },
+            "total": 10740.07,
+            "online_orders": 15,
+            "orders_by_channel": {
+              "swiggy": 9,
+              "zomato": 6,
+              "ownly": 0
+            },
+            "dine_in": 7133.9,
+            "dine_in_orders": 24
           }
         ],
         "wtd": {
-          "online": 17490.51,
-          "total": 45261.479999999996,
-          "online_orders": 59,
-          "dine_in": 27770.97,
-          "dine_in_orders": 86
+          "online": 21096.68,
+          "total": 56001.549999999996,
+          "online_orders": 74,
+          "dine_in": 34904.87,
+          "dine_in_orders": 110
         },
         "mtd": {
-          "online": 14223.15,
-          "total": 36380.119999999995,
-          "online_orders": 41,
-          "dine_in": 22156.97,
-          "dine_in_orders": 66
+          "online": 17829.32,
+          "total": 47120.189999999995,
+          "online_orders": 56,
+          "dine_in": 29290.870000000003,
+          "dine_in_orders": 90
         },
         "lifetime": {
-          "online": 289131.5800000001,
-          "total": 957188.44,
-          "online_orders": 944,
-          "dine_in": 668056.8599999998,
-          "dine_in_orders": 2103
+          "online": 292622.75000000006,
+          "total": 955040.6499999998,
+          "online_orders": 958,
+          "dine_in": 662417.8999999998,
+          "dine_in_orders": 2080
         }
       },
       "ops_computed": {
         "daily": [
-          {
-            "date": "2026-09-05",
-            "platform": "Swiggy",
-            "order_count": 1,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 0.0
-          },
           {
             "date": "2026-09-06",
             "platform": "Swiggy",
@@ -47933,6 +48727,20 @@
             "order_count": 5,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 8.4
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 9,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 6,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
           }
         ]
       },
@@ -48118,15 +48926,6 @@
       },
       "discounts": {
         "daily": [
-          {
-            "date": "2026-09-05",
-            "channel": "swiggy",
-            "gross_sales": 105.0,
-            "discount": 0.0,
-            "aggregator_discount": 0.0,
-            "merchant_discount": 0.0,
-            "orders": 1
-          },
           {
             "date": "2026-09-06",
             "channel": "swiggy",
@@ -49638,6 +50437,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 376.0,
             "orders": 5
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 3118.0,
+            "discount": 1136.99,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1136.99,
+            "orders": 9
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 2168.0,
+            "discount": 780.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 780.0,
+            "orders": 6
           }
         ]
       }
@@ -49647,7 +50464,7 @@
       "display_name": "CJB ODC",
       "city": "Unclassified",
       "launch_date": "2026-11-18",
-      "days_since_launch": 16,
+      "days_since_launch": 17,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -49771,7 +50588,7 @@
       "display_name": "MYQ SB Sayyaji Rao Rd",
       "city": "Unclassified",
       "launch_date": "2026-11-17",
-      "days_since_launch": 17,
+      "days_since_launch": 18,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -50077,26 +50894,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 2390.01,
+              "zomato": 1581.4599999999998,
+              "ownly": 0.0
+            },
+            "total": 3971.4700000000003,
+            "online_orders": 13,
+            "orders_by_channel": {
+              "swiggy": 7,
+              "zomato": 6,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 11965.720000000001,
-          "total": 11965.720000000001,
-          "online_orders": 40,
+          "online": 15937.190000000002,
+          "total": 15937.190000000002,
+          "online_orders": 53,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 8053.4,
-          "total": 8053.4,
-          "online_orders": 27,
+          "online": 12024.869999999999,
+          "total": 12024.869999999999,
+          "online_orders": 40,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 52840.25,
-          "total": 52840.25,
-          "online_orders": 143,
+          "online": 56811.72,
+          "total": 56811.72,
+          "online_orders": 156,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -50333,6 +51167,20 @@
             "order_count": 6,
             "cancelled_orders": 1,
             "kpt_p80_minutes": 34.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 6,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 26.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 7,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 31.8
           }
         ]
       },
@@ -50654,6 +51502,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 544.0,
             "orders": 5
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 2468.0,
+            "discount": 990.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 990.0,
+            "orders": 6
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 3606.0,
+            "discount": 1390.99,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1390.99,
+            "orders": 7
           }
         ]
       }
@@ -50663,7 +51529,7 @@
       "display_name": "MYQ Panchavati plaza",
       "city": "Unclassified",
       "launch_date": "2026-10-13",
-      "days_since_launch": 52,
+      "days_since_launch": 53,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -50872,10 +51738,10 @@
             "date": "2026-10-25",
             "online": {
               "swiggy": 2055.0,
-              "zomato": 3843.44,
+              "zomato": 3843.4399999999996,
               "ownly": 0.0
             },
-            "total": 5898.4400000000005,
+            "total": 5898.44,
             "online_orders": 18,
             "orders_by_channel": {
               "swiggy": 5,
@@ -51530,26 +52396,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 440.02,
+              "zomato": 954.4399999999999,
+              "ownly": 0.0
+            },
+            "total": 1394.46,
+            "online_orders": 6,
+            "orders_by_channel": {
+              "swiggy": 3,
+              "zomato": 3,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 8182.060000000001,
-          "total": 8182.060000000001,
-          "online_orders": 22,
+          "online": 9576.52,
+          "total": 9576.52,
+          "online_orders": 28,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 5314.75,
-          "total": 5314.75,
-          "online_orders": 15,
+          "online": 6709.21,
+          "total": 6709.21,
+          "online_orders": 21,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 174215.11999999997,
-          "total": 174215.11999999997,
-          "online_orders": 438,
+          "online": 175609.57999999996,
+          "total": 175609.57999999996,
+          "online_orders": 444,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -51964,17 +52847,17 @@
           },
           {
             "date": "2026-11-13",
-            "platform": "Swiggy",
-            "order_count": 2,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.0
-          },
-          {
-            "date": "2026-11-13",
             "platform": "Zomato",
             "order_count": 4,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 17.8
+          },
+          {
+            "date": "2026-11-13",
+            "platform": "Swiggy",
+            "order_count": 2,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
           },
           {
             "date": "2026-11-14",
@@ -52241,6 +53124,20 @@
             "order_count": 3,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 5.2
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 3,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 8.4
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 3,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 0.0
           }
         ]
       },
@@ -53247,6 +54144,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 202.0,
             "orders": 3
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 1335.0,
+            "discount": 443.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 443.0,
+            "orders": 3
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 795.0,
+            "discount": 404.98,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 404.98,
+            "orders": 3
           }
         ]
       }
@@ -53256,7 +54171,7 @@
       "display_name": "MYQ Mall Of Mysore",
       "city": "Unclassified",
       "launch_date": "2026-10-13",
-      "days_since_launch": 52,
+      "days_since_launch": 53,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -54157,28 +55072,45 @@
             },
             "dine_in": 1992.0,
             "dine_in_orders": 10
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 810.01,
+              "zomato": 1926.0,
+              "ownly": 0.0
+            },
+            "total": 3461.01,
+            "online_orders": 10,
+            "orders_by_channel": {
+              "swiggy": 3,
+              "zomato": 7,
+              "ownly": 0
+            },
+            "dine_in": 725.0,
+            "dine_in_orders": 5
           }
         ],
         "wtd": {
-          "online": 10399.560000000001,
-          "total": 18055.760000000002,
-          "online_orders": 29,
-          "dine_in": 7656.2,
-          "dine_in_orders": 37
+          "online": 13135.570000000002,
+          "total": 21516.770000000004,
+          "online_orders": 39,
+          "dine_in": 8381.2,
+          "dine_in_orders": 42
         },
         "mtd": {
-          "online": 7822.63,
-          "total": 13786.73,
-          "online_orders": 21,
-          "dine_in": 5964.1,
-          "dine_in_orders": 29
+          "online": 10558.64,
+          "total": 17247.739999999998,
+          "online_orders": 31,
+          "dine_in": 6689.1,
+          "dine_in_orders": 34
         },
         "lifetime": {
-          "online": 163095.09000000003,
-          "total": 385866.6599999999,
-          "online_orders": 476,
-          "dine_in": 222771.57000000007,
-          "dine_in_orders": 892
+          "online": 165831.10000000003,
+          "total": 389327.6699999999,
+          "online_orders": 486,
+          "dine_in": 223496.57000000007,
+          "dine_in_orders": 897
         }
       },
       "ops_computed": {
@@ -54882,6 +55814,20 @@
             "order_count": 1,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 3,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 0.6
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 7,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
           }
         ]
       },
@@ -55838,6 +56784,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 66.0,
             "orders": 1
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 1075.0,
+            "discount": 354.99,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 355.0,
+            "orders": 3
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 2585.0,
+            "discount": 785.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 785.0,
+            "orders": 7
           }
         ]
       }
@@ -55847,7 +56811,7 @@
       "display_name": "MYQ Nexus Mysore",
       "city": "Unclassified",
       "launch_date": "2026-10-13",
-      "days_since_launch": 52,
+      "days_since_launch": 53,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -56748,28 +57712,45 @@
             },
             "dine_in": 4661.87,
             "dine_in_orders": 19
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 1076.0,
+              "zomato": 1075.35,
+              "ownly": 0.0
+            },
+            "total": 11543.54,
+            "online_orders": 6,
+            "orders_by_channel": {
+              "swiggy": 2,
+              "zomato": 4,
+              "ownly": 0
+            },
+            "dine_in": 9392.19,
+            "dine_in_orders": 29
           }
         ],
         "wtd": {
-          "online": 14882.11,
-          "total": 44654.090000000004,
-          "online_orders": 44,
-          "dine_in": 29771.98,
-          "dine_in_orders": 95
+          "online": 17033.46,
+          "total": 56197.630000000005,
+          "online_orders": 50,
+          "dine_in": 39164.17,
+          "dine_in_orders": 124
         },
         "mtd": {
-          "online": 9580.21,
-          "total": 31505.190000000002,
-          "online_orders": 30,
-          "dine_in": 21924.98,
-          "dine_in_orders": 71
+          "online": 11731.56,
+          "total": 43048.73,
+          "online_orders": 36,
+          "dine_in": 31317.17,
+          "dine_in_orders": 100
         },
         "lifetime": {
-          "online": 188538.49000000002,
-          "total": 1074316.4399999997,
-          "online_orders": 536,
-          "dine_in": 885777.95,
-          "dine_in_orders": 2437
+          "online": 190689.84000000003,
+          "total": 1085859.9799999997,
+          "online_orders": 542,
+          "dine_in": 895170.1399999999,
+          "dine_in_orders": 2466
         }
       },
       "ops_computed": {
@@ -57480,6 +58461,20 @@
             "order_count": 5,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 2,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 0.8
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 4,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
           }
         ]
       },
@@ -58493,6 +59488,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 1307.5,
             "orders": 5
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 2110.0,
+            "discount": 1074.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1074.0,
+            "orders": 2
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 1788.0,
+            "discount": 783.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 783.0,
+            "orders": 4
           }
         ]
       }
@@ -58502,7 +59515,7 @@
       "display_name": "CJB SB Vilanguruchi Tidel park",
       "city": "Unclassified",
       "launch_date": "2026-10-08",
-      "days_since_launch": 57,
+      "days_since_launch": 58,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -58541,10 +59554,10 @@
             "date": "2026-10-09",
             "online": {
               "swiggy": 3629.0,
-              "zomato": 1289.8899999999999,
+              "zomato": 1289.89,
               "ownly": 0.0
             },
-            "total": 4918.889999999999,
+            "total": 4918.89,
             "online_orders": 13,
             "orders_by_channel": {
               "swiggy": 10,
@@ -59488,26 +60501,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 1552.0,
+              "zomato": 390.55,
+              "ownly": 0.0
+            },
+            "total": 1942.55,
+            "online_orders": 3,
+            "orders_by_channel": {
+              "swiggy": 2,
+              "zomato": 1,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 15975.34,
-          "total": 15975.34,
-          "online_orders": 53,
+          "online": 17917.89,
+          "total": 17917.89,
+          "online_orders": 56,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 10589.25,
-          "total": 10589.25,
-          "online_orders": 32,
+          "online": 12531.8,
+          "total": 12531.8,
+          "online_orders": 35,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 279268.79,
-          "total": 279268.79,
-          "online_orders": 718,
+          "online": 281211.33999999997,
+          "total": 281211.33999999997,
+          "online_orders": 721,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -60297,6 +61327,20 @@
             "order_count": 7,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 4.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 2,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 6.8
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 1,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 13.0
           }
         ]
       },
@@ -61417,6 +62461,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 1156.99,
             "orders": 7
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 2965.0,
+            "discount": 1483.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1483.0,
+            "orders": 2
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 695.0,
+            "discount": 330.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 330.0,
+            "orders": 1
           }
         ]
       }
@@ -61426,7 +62488,7 @@
       "display_name": "CJB SB Thudiyalur",
       "city": "Unclassified",
       "launch_date": "2026-10-08",
-      "days_since_launch": 57,
+      "days_since_launch": 58,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -62412,26 +63474,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 1546.0,
+              "zomato": 786.45,
+              "ownly": 0.0
+            },
+            "total": 2332.45,
+            "online_orders": 6,
+            "orders_by_channel": {
+              "swiggy": 4,
+              "zomato": 2,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 9483.48,
-          "total": 9483.48,
-          "online_orders": 28,
+          "online": 11815.93,
+          "total": 11815.93,
+          "online_orders": 34,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 7543.47,
-          "total": 7543.47,
-          "online_orders": 22,
+          "online": 9875.92,
+          "total": 9875.92,
+          "online_orders": 28,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 212455.41000000003,
-          "total": 212455.41000000003,
-          "online_orders": 562,
+          "online": 214787.86000000004,
+          "total": 214787.86000000004,
+          "online_orders": 568,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -63221,6 +64300,20 @@
             "order_count": 1,
             "cancelled_orders": 1,
             "kpt_p80_minutes": null
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 3,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 7.6
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 4,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 7.4
           }
         ]
       },
@@ -63364,6 +64457,14 @@
           },
           {
             "date": "2026-12-03",
+            "channel": "zomato",
+            "cancelled_by": "merchant",
+            "reason": "Item out of stock",
+            "caused_by": "Restaurant",
+            "count": 1
+          },
+          {
+            "date": "2026-12-04",
             "channel": "zomato",
             "cancelled_by": "merchant",
             "reason": "Item out of stock",
@@ -64372,6 +65473,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 371.0,
             "orders": 5
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 1065.0,
+            "discount": 330.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 330.0,
+            "orders": 2
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 2275.0,
+            "discount": 859.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 859.0,
+            "orders": 4
           }
         ]
       }
@@ -64381,7 +65500,7 @@
       "display_name": "CJB Saravanampatti",
       "city": "Unclassified",
       "launch_date": "2026-10-08",
-      "days_since_launch": 57,
+      "days_since_launch": 58,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -65367,26 +66486,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 2662.0,
+              "zomato": 0.0,
+              "ownly": 0.0
+            },
+            "total": 2662.0,
+            "online_orders": 7,
+            "orders_by_channel": {
+              "swiggy": 7,
+              "zomato": 0,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 8871.89,
-          "total": 8871.89,
-          "online_orders": 21,
+          "online": 11533.89,
+          "total": 11533.89,
+          "online_orders": 28,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 7350.35,
-          "total": 7350.35,
-          "online_orders": 19,
+          "online": 10012.35,
+          "total": 10012.35,
+          "online_orders": 26,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 180739.06999999998,
-          "total": 180739.06999999998,
-          "online_orders": 481,
+          "online": 183401.06999999998,
+          "total": 183401.06999999998,
+          "online_orders": 488,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -66176,6 +67312,13 @@
             "order_count": 4,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 3.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 7,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 4.6
           }
         ]
       },
@@ -67318,6 +68461,15 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 602.0,
             "orders": 4
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 6220.0,
+            "discount": 3728.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 3728.0,
+            "orders": 7
           }
         ]
       }
@@ -67327,7 +68479,7 @@
       "display_name": "CJB Brookefields Mall",
       "city": "Unclassified",
       "launch_date": "2026-10-08",
-      "days_since_launch": 57,
+      "days_since_launch": 58,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -68313,28 +69465,45 @@
             },
             "dine_in": 13203.0,
             "dine_in_orders": 35
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 1245.0,
+              "zomato": 73.83,
+              "ownly": 0.0
+            },
+            "total": 22317.83,
+            "online_orders": 5,
+            "orders_by_channel": {
+              "swiggy": 4,
+              "zomato": 1,
+              "ownly": 0
+            },
+            "dine_in": 20999.0,
+            "dine_in_orders": 52
           }
         ],
         "wtd": {
-          "online": 18311.08,
-          "total": 77159.11,
-          "online_orders": 41,
-          "dine_in": 58848.03,
-          "dine_in_orders": 154
+          "online": 19629.910000000003,
+          "total": 99476.94,
+          "online_orders": 46,
+          "dine_in": 79847.03,
+          "dine_in_orders": 206
         },
         "mtd": {
-          "online": 13330.92,
-          "total": 53876.92,
-          "online_orders": 35,
-          "dine_in": 40546.0,
-          "dine_in_orders": 107
+          "online": 14649.75,
+          "total": 76194.75,
+          "online_orders": 40,
+          "dine_in": 61545.0,
+          "dine_in_orders": 159
         },
         "lifetime": {
-          "online": 225578.27,
-          "total": 2778948.959999999,
-          "online_orders": 471,
-          "dine_in": 2553370.6899999995,
-          "dine_in_orders": 5862
+          "online": 226897.09999999998,
+          "total": 2801266.789999999,
+          "online_orders": 476,
+          "dine_in": 2574369.6899999995,
+          "dine_in_orders": 5914
         }
       },
       "ops_computed": {
@@ -69078,6 +70247,20 @@
             "date": "2026-12-03",
             "platform": "Zomato",
             "order_count": 5,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 0.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 4,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 1,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 0.0
           }
@@ -70145,6 +71328,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 1047.0,
             "orders": 5
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 2255.0,
+            "discount": 1100.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1100.0,
+            "orders": 4
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 145.0,
+            "discount": 76.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 76.0,
+            "orders": 1
           }
         ]
       }
@@ -70154,7 +71355,7 @@
       "display_name": "CJB Hopes",
       "city": "Unclassified",
       "launch_date": "2026-10-08",
-      "days_since_launch": 57,
+      "days_since_launch": 58,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -71140,26 +72341,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 1977.0,
+              "zomato": 1793.32,
+              "ownly": 0.0
+            },
+            "total": 3770.3199999999997,
+            "online_orders": 11,
+            "orders_by_channel": {
+              "swiggy": 8,
+              "zomato": 3,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 22023.300000000003,
-          "total": 22023.300000000003,
-          "online_orders": 62,
+          "online": 25793.620000000003,
+          "total": 25793.620000000003,
+          "online_orders": 73,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 16418.81,
-          "total": 16418.81,
-          "online_orders": 47,
+          "online": 20189.13,
+          "total": 20189.13,
+          "online_orders": 58,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 475979.9199999998,
-          "total": 475979.9199999998,
-          "online_orders": 1252,
+          "online": 479750.2399999998,
+          "total": 479750.2399999998,
+          "online_orders": 1263,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -71949,6 +73167,20 @@
             "order_count": 2,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.6
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 8,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 5,
+            "cancelled_orders": 2,
+            "kpt_p80_minutes": 4.2
           }
         ]
       },
@@ -72196,6 +73428,14 @@
           },
           {
             "date": "2026-12-02",
+            "channel": "zomato",
+            "cancelled_by": "merchant",
+            "reason": "Item out of stock",
+            "caused_by": "Restaurant",
+            "count": 2
+          },
+          {
+            "date": "2026-12-04",
             "channel": "zomato",
             "cancelled_by": "merchant",
             "reason": "Item out of stock",
@@ -73213,6 +74453,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 245.0,
             "orders": 2
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 2884.0,
+            "discount": 1102.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1102.0,
+            "orders": 8
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 3105.0,
+            "discount": 1429.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1429.0,
+            "orders": 3
           }
         ]
       }
@@ -73222,7 +74480,7 @@
       "display_name": "CJB SB RS Puram",
       "city": "Unclassified",
       "launch_date": "2026-10-08",
-      "days_since_launch": 57,
+      "days_since_launch": 58,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -74208,26 +75466,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 0.0,
+              "zomato": 2967.32,
+              "ownly": 0.0
+            },
+            "total": 2967.32,
+            "online_orders": 8,
+            "orders_by_channel": {
+              "swiggy": 0,
+              "zomato": 8,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 11199.68,
-          "total": 11199.68,
-          "online_orders": 31,
+          "online": 14167.0,
+          "total": 14167.0,
+          "online_orders": 39,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 9134.65,
-          "total": 9134.65,
-          "online_orders": 23,
+          "online": 12101.97,
+          "total": 12101.97,
+          "online_orders": 31,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 359531.69999999995,
-          "total": 359531.69999999995,
-          "online_orders": 832,
+          "online": 362499.01999999996,
+          "total": 362499.01999999996,
+          "online_orders": 840,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -75024,6 +76299,13 @@
             "order_count": 6,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 9.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 8,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 9.8
           }
         ]
       },
@@ -76144,6 +77426,15 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 2762.0,
             "orders": 6
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 4148.0,
+            "discount": 1374.8,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1374.8,
+            "orders": 8
           }
         ]
       }
@@ -76153,7 +77444,7 @@
       "display_name": "CJB Saibaba Colony",
       "city": "Unclassified",
       "launch_date": "2026-10-08",
-      "days_since_launch": 57,
+      "days_since_launch": 58,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -76663,26 +77954,43 @@
             },
             "dine_in": 0.0,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 4191.03,
+              "zomato": 640.93,
+              "ownly": 0.0
+            },
+            "total": 4831.96,
+            "online_orders": 9,
+            "orders_by_channel": {
+              "swiggy": 8,
+              "zomato": 1,
+              "ownly": 0
+            },
+            "dine_in": 0.0,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 11208.11,
-          "total": 11208.11,
-          "online_orders": 40,
+          "online": 16040.07,
+          "total": 16040.07,
+          "online_orders": 49,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 9109.4,
-          "total": 9109.4,
-          "online_orders": 31,
+          "online": 13941.36,
+          "total": 13941.36,
+          "online_orders": 40,
           "dine_in": 0.0,
           "dine_in_orders": 0
         },
         "lifetime": {
-          "online": 103359.24000000002,
-          "total": 103359.24000000002,
-          "online_orders": 297,
+          "online": 108191.20000000003,
+          "total": 108191.20000000003,
+          "online_orders": 306,
           "dine_in": 0.0,
           "dine_in_orders": 0
         }
@@ -77080,6 +78388,20 @@
             "order_count": 2,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 7.2
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 1,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": null
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 9,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 6.4
           }
         ]
       },
@@ -77169,6 +78491,14 @@
             "date": "2026-12-03",
             "channel": "zomato",
             "cancelled_by": "merchant",
+            "reason": "Item out of stock",
+            "caused_by": "Restaurant",
+            "count": 1
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "cancelled_by": "aggregator",
             "reason": "Item out of stock",
             "caused_by": "Restaurant",
             "count": 1
@@ -77680,6 +79010,24 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 369.0,
             "orders": 2
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 930.0,
+            "discount": 331.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 331.0,
+            "orders": 1
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 5810.0,
+            "discount": 1978.97,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1978.97,
+            "orders": 8
           }
         ]
       }
@@ -77689,7 +79037,7 @@
       "display_name": "CJB Prozone Mall",
       "city": "Unclassified",
       "launch_date": "2026-10-08",
-      "days_since_launch": 57,
+      "days_since_launch": 58,
       "ratings": {
         "swiggy": {
           "rating": null,
@@ -78000,7 +79348,7 @@
             "date": "2026-10-25",
             "online": {
               "swiggy": 2134.0,
-              "zomato": 723.3199999999999,
+              "zomato": 723.32,
               "ownly": 0.0
             },
             "total": 41238.05999999999,
@@ -78675,28 +80023,45 @@
             },
             "dine_in": 10927.2,
             "dine_in_orders": 39
+          },
+          {
+            "date": "2026-12-04",
+            "online": {
+              "swiggy": 1852.0,
+              "zomato": 303.88,
+              "ownly": 0.0
+            },
+            "total": 17015.88,
+            "online_orders": 6,
+            "orders_by_channel": {
+              "swiggy": 5,
+              "zomato": 1,
+              "ownly": 0
+            },
+            "dine_in": 14860.0,
+            "dine_in_orders": 34
           }
         ],
         "wtd": {
-          "online": 8561.43,
-          "total": 51756.14,
-          "online_orders": 22,
-          "dine_in": 43194.71000000001,
-          "dine_in_orders": 136
+          "online": 10717.310000000001,
+          "total": 68772.02,
+          "online_orders": 28,
+          "dine_in": 58054.71000000001,
+          "dine_in_orders": 170
         },
         "mtd": {
-          "online": 7167.42,
-          "total": 39373.03,
-          "online_orders": 16,
-          "dine_in": 32205.610000000004,
-          "dine_in_orders": 102
+          "online": 9323.3,
+          "total": 56388.91,
+          "online_orders": 22,
+          "dine_in": 47065.61,
+          "dine_in_orders": 136
         },
         "lifetime": {
-          "online": 154161.18,
-          "total": 1427592.5199999998,
-          "online_orders": 381,
-          "dine_in": 1273431.3399999999,
-          "dine_in_orders": 3333
+          "online": 156317.06,
+          "total": 1444608.3999999997,
+          "online_orders": 387,
+          "dine_in": 1288291.3399999999,
+          "dine_in_orders": 3367
         }
       },
       "ops_computed": {
@@ -79456,6 +80821,20 @@
             "order_count": 4,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Swiggy",
+            "order_count": 6,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-12-04",
+            "platform": "Zomato",
+            "order_count": 1,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 0.0
           }
         ]
       },
@@ -79479,6 +80858,14 @@
           },
           {
             "date": "2026-11-26",
+            "channel": "swiggy",
+            "cancelled_by": "aggregator",
+            "reason": "Cancelled by platform",
+            "caused_by": "Platform",
+            "count": 1
+          },
+          {
+            "date": "2026-12-04",
             "channel": "swiggy",
             "cancelled_by": "aggregator",
             "reason": "Cancelled by platform",
@@ -80460,11 +81847,29 @@
             "aggregator_discount": 0.0,
             "merchant_discount": 680.0,
             "orders": 4
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "swiggy",
+            "gross_sales": 3335.0,
+            "discount": 1583.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 1583.0,
+            "orders": 5
+          },
+          {
+            "date": "2026-12-04",
+            "channel": "zomato",
+            "gross_sales": 310.0,
+            "discount": 26.0,
+            "aggregator_discount": 0.0,
+            "merchant_discount": 26.0,
+            "orders": 1
           }
         ]
       }
     }
   ],
-  "generated_at_ist": "2026-12-04T01:29:58.152804+05:30",
+  "generated_at_ist": "2026-12-05T06:56:40.863273+05:30",
   "window_days": 90
 }
